@@ -28,7 +28,7 @@ recent prices, and a small script to measure it before trusting a result about s
 
 - With typical days, longer storage always looks less useful than it is. Taking 24 days instead of 12 does not repair
   this: the missing part is the link between days, not the number of days.
-- Typical weeks give the right order for 24 hours. They still lose 15 to 24 % at one week of storage in Switzerland,
+- Typical weeks give the right order for 24 hours. They still lose 10 to 24 % at one week of storage in Switzerland,
   even when all 52 weeks are kept, because the link between weeks is cut.
 - Solving every day alone can give slightly more than the full year (up to 4 %): each day may start half full, and
   nobody paid for that energy.
